@@ -1084,8 +1084,8 @@
     },
     {
       "source": "openrouter",
-      "id": "recursive/flint-v1.0:free",
-      "name": "Recursive: Flint (free)",
+      "id": "recursive/flint-v1.1:free",
+      "name": "Recursive: Flint 1.1 (free)",
       "context_length": 262144,
       "input_modalities": [
         "text"
@@ -1093,18 +1093,18 @@
       "output_modalities": [
         "text"
       ],
-      "created": 1792622765,
-      "description": "Flint is an open-weight mixture-of-experts model from Recursive, with about 2.5B active parameters out of 40B total, built by Recursive's autoresearch system Eureka Machine for coding agents. It is suited...",
+      "created": 1796248465,
+      "description": "Flint 1.1 is an open-weight mixture-of-experts model from Recursive, with about 2.5B active parameters out of 39.8B total, built for coding agents. It improves agentic coding, multi-turn tool use, and...",
       "links": {
-        "platform_page": "https://openrouter.ai/recursive/flint-v1.0:free",
-        "hugging_face": "RecursiveSI/flint"
+        "platform_page": "https://openrouter.ai/recursive/flint-v1.1:free",
+        "hugging_face": "RecursiveSI/flint-v1.1"
       },
       "raw": {
-        "id": "recursive/flint-v1.0:free",
-        "canonical_slug": "recursive/flint-v1.0-20261021",
-        "hugging_face_id": "RecursiveSI/flint",
-        "name": "Recursive: Flint (free)",
-        "created": 1792622765,
+        "id": "recursive/flint-v1.1:free",
+        "canonical_slug": "recursive/flint-v1.1-20261202",
+        "hugging_face_id": "RecursiveSI/flint-v1.1",
+        "name": "Recursive: Flint 1.1 (free)",
+        "created": 1796248465,
         "context_length": 262144,
         "architecture": {
           "modality": "text->text",
@@ -1142,10 +1142,10 @@
         ],
         "default_parameters": {},
         "supported_voices": null,
-        "knowledge_cutoff": null,
+        "knowledge_cutoff": "2026-06-01",
         "expiration_date": null,
         "links": {
-          "details": "/api/v1/models/recursive/flint-v1.0-20261021/endpoints"
+          "details": "/api/v1/models/recursive/flint-v1.1-20261202/endpoints"
         },
         "endpoints": [
           "/api/v1/chat/completions",
