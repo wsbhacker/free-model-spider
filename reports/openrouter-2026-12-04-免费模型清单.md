@@ -4,15 +4,16 @@
 ## 🆕 新增 (2)
 ### particle-ai/particle-1:free
 - 名称：Particle AI: Particle-1 (free)
-- 介绍：Particle-1 是 Particle AI 推出的高 token 效率智能体编程模型，基于 DeepSeek V4.1 Flash 后训练，面向终端工作流、代码库修改等软件工程任务。其 token 效率显著提升，平均减少约 45% 的 token 消耗；支持 104 万 token 上下文与文本、图像输入、文本输出，最大输出 131,072 token，可通过 OpenRouter 等渠道免费使用。
-- 要点：基于 DeepSeek V4.1 Flash 后训练的智能体编程模型；平均减少约 45% token 消耗，token 效率高；上下文长度 1,048,576 token，最大输出 131,072 token；支持文本与图像输入、文本输出；适用于终端工作流、代码库修改等软件工程场景
-- 链接：[平台页](https://openrouter.ai/particle-ai/particle-1:free) ｜ <https://particle.ai/blog/introducing-particle-1> ｜ <https://rewind.ai/apps/particle-ai-particle-1/> ｜ <https://modelslab.com/models/particle-ai/particle-ai-particle-1-free>
+- 介绍：Particle-1 是 Particle AI 推出的 token 高效型智能体编码模型，基于 DeepSeek V4.1 Flash 进行后训练，适合终端工作流、代码库修改等软件工程任务。官方称其在多种场景下平均减少约 45% 的 token 消耗。该版本为免费版，支持文本与图像输入、文本输出，上下文长度达 1048576 token。
+- 要点：Particle AI 出品的智能体编码模型，基于 DeepSeek V4.1 Flash 后训练；token 高效：官方称平均减少约 45% token 消耗；适用于终端工作流、代码库改动等软件工程场景；免费使用，支持文本/图像输入与文本输出，上下文约 100 万 token
+- 注意：搜索结果多为平台页面摘要，未提供基准测试、具体模型规模等详细信息；约 45% token 节省数据来自官方博客摘要，缺少第三方验证。
+- 链接：[平台页](https://openrouter.ai/particle-ai/particle-1:free) ｜ <https://particle.ai/blog/introducing-particle-1> ｜ <https://pi.dev/models/openrouter/particle-ai-particle-1-free> ｜ <https://rewind.ai/apps/particle-ai-particle-1/>
 ### ~recursive/flint-latest:free
 - 名称：Recursive: Flint Latest (free)
-- 介绍：Recursive: Flint Latest (free) 是 Recursive 公司在 OpenRouter 上的模型入口，始终重定向至 Flint 家族的最新版本，完全免费使用，支持 262,144 token 上下文窗口，输入输出均为文本。Flint 系列是面向笔记本电脑的开源编码模型，其中 Flint 1.1 为 39.8B 开放权重模型，采用 Apache 2.0 许可，也可通过 Vercel AI Gateway 免费调用。
-- 要点：始终自动重定向到 Flint 家族最新模型；完全免费，262,144 token 上下文窗口，文本输入输出；Flint 1.1 为 39.8B 开放权重编码模型，Apache 2.0 许可；Flint 由 Recursive 自身 AI 研究系统主要构建，定位笔记本端编码
-- 注意：搜索结果对 Flint 具体版本、参数细节（如 39.8B）的描述来自第三方报道，平台元数据本身仅说明该入口为免费重定向别名，未列出版号、发布日期等详细信息。
-- 链接：[平台页](https://openrouter.ai/~recursive/flint-latest:free) ｜ <https://news.sulat.com/2026/12/03/recursive-flint-openrouter/> ｜ <https://modelslab.com/models/recursive/recursive-flint-latest-free> ｜ <https://techcrunch.com/2026/10/21/recursive-launches-flint-a-laptop-coding-model-it-says-was-largely-built-by-ai/>
+- 介绍：Recursive: Flint Latest (free) 是 Recursive 公司在 OpenRouter 上提供的免费文本生成模型入口，会始终重定向至 Flint 系列的最新版本，支持 262,144 token 上下文窗口。该系列定位为可在笔记本上运行的编程模型，据称主要由其 AI 研究系统自行构建；最新 Flint 1.1 为 39.8B 开放权重模型，采用 Apache 2.0 许可，免费提供于 OpenRouter 与 Vercel AI Gateway。
+- 要点：免费模型，始终重定向至 Flint 家族最新版；262,144 token 上下文，文本输入输出；Flint 定位笔记本端编程模型，由 AI 系统主导构建；Flint 1.1 为 39.8B 开放权重模型，Apache 2.0 许可；同时免费提供于 OpenRouter 与 Vercel AI Gateway
+- 注意：搜索结果未明确『Flint Latest (free)』具体指向哪一版本（如是否为 1.1），部分信息来自新闻报道，与当前实时状态可能存在差异。
+- 链接：[平台页](https://openrouter.ai/~recursive/flint-latest:free) ｜ <https://modelslab.com/models/recursive/recursive-flint-latest-free> ｜ <https://news.sulat.com/2026/12/03/recursive-flint-openrouter/> ｜ <https://techcrunch.com/2026/10/21/recursive-launches-flint-a-laptop-coding-model-it-says-was-largely-built-by-ai/>
 
 ## 🗑️ 移除——无变化
 - 无
