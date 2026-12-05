@@ -1,8 +1,13 @@
 # OpenRouter 免费模型清单 2026-12-05
-> 免费 14 个（2026-12-04：+0 / -0）
+> 免费 15 个（2026-12-04：+1 / -0）
 
-## 🆕 新增——无变化
-- 无
+## 🆕 新增 (1)
+### stealth/tinsel-alpha
+- 名称：Tinsel Alpha
+- 介绍：Tinsel Alpha（stealth/tinsel-alpha）是由一家未公开实验室发布的免费小型模型，主要面向高吞吐的编码与工具调用任务，可用于精准代码编辑、工具调用及从文档中提取关键信息。它支持1,048,576 token超长上下文，输入模态涵盖文本、图像、视频、文件与音频，仅输出文本，已在OpenRouter、Vercel AI Gateway等平台上架。
+- 要点：免费小型模型，适合高吞吐编码与工具调用任务；支持约104万token超长上下文；输入支持文本、图像、视频、文件、音频，仅输出文本；由未公开实验室发布，已在OpenRouter、Vercel AI Gateway等平台提供
+- 注意：材料未给出具体性能基准、开发机构名称及最大输出token之外的更多细节；发布方为“未公开实验室”，具体背景无法确认。
+- 链接：[平台页](https://openrouter.ai/stealth/tinsel-alpha) ｜ <https://www.orcarouter.ai/blog/tinsel-alpha-stealth-leak> ｜ <https://aicrier.com/post/f5g3ctps62siarvs9lfg> ｜ <https://aicrier.com/post/mu21u0x9spbizpzawbi0>
 
 ## 🗑️ 移除——无变化
 - 无

@@ -4,8 +4,32 @@
   "display_name": "OpenRouter",
   "date": "2026-12-05",
   "baseline_date": "2026-12-04",
-  "total": 14,
-  "added": [],
+  "total": 15,
+  "added": [
+    {
+      "source": "openrouter",
+      "id": "stealth/tinsel-alpha",
+      "name": "Tinsel Alpha",
+      "context_length": 1048576,
+      "input_modalities": [
+        "text",
+        "image",
+        "video",
+        "file",
+        "audio"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "created": 1796352012,
+      "description": "Tinsel Alpha is a small model for high-volume coding and tool-use tasks. Use it for focused code edits, tool calls, and pulling key information from documents. In a larger workflow,...",
+      "links": {
+        "platform_page": "https://openrouter.ai/stealth/tinsel-alpha",
+        "hugging_face": ""
+      },
+      "page_url": "https://openrouter.ai/stealth/tinsel-alpha"
+    }
+  ],
   "removed": [],
   "unchanged": [
     {
