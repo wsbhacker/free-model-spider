@@ -4,10 +4,9 @@
   "display_name": "OpenRouter",
   "date": "2026-12-07",
   "baseline_date": "2026-12-06",
-  "total": 15,
+  "total": 14,
   "added": [],
-  "removed": [],
-  "unchanged": [
+  "removed": [
     {
       "source": "openrouter",
       "id": "baidu/ernie-5.5-flash-preview:free",
@@ -26,7 +25,9 @@
         "hugging_face": "baidu/ERNIE-5.5-Flash-Preview"
       },
       "page_url": "https://openrouter.ai/baidu/ernie-5.5-flash-preview:free"
-    },
+    }
+  ],
+  "unchanged": [
     {
       "source": "openrouter",
       "id": "google/gemma-4-26b-a4b-it:free",
