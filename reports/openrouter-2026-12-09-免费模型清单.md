@@ -4,10 +4,10 @@
 ## 🆕 新增 (1)
 ### meta/muse-ember-1.1:free
 - 名称：Meta: Muse Ember 1.1 (free)
-- 介绍：Meta 发布 Muse Ember 1.1，是其最小、最高效的多模态轻量执行模型，前代为 Muse Ember，面向高吞吐的智能体工作流执行，如编码子任务、工具调用与文档处理。模型支持 104 万 token 上下文，输入可为文本、图像、视频、文件与音频，输出文本。官方称其在智能体、编码与多模态评测中表现提升，单任务成本约降半。当前通过 OpenRouter 提供免费版本（含速率限制），并可搭配付费端点使用。
-- 要点：Meta 最小、最高效的多模态模型，Muse Ember 的升级版；面向高吞吐智能体工作流：编码子任务、工具调用等；1048576 token 上下文；多模态输入（文本/图像/视频/文件/音频）；单任务成本约降半；OpenRouter 提供免费端点（有速率限制）
-- 注意：搜索结果对具体定价与免费期限说法不一（如“首周免费”“12月15日前免费”“输入 $0.07/百万 token”），且日期相互矛盾，未在元数据中核实；免费端点的限制细节需查阅文档。
-- 链接：[平台页](https://openrouter.ai/meta/muse-ember-1.1:free) ｜ <https://dev.meta.ai/models/muse-ember> ｜ <https://venturebeat.com/technology/meta-launches-updated-small-proprietary-model-muse-ember-1-1-cutting-per-task-costs-in-half> ｜ <https://x.com/AIatMeta/status/2130332900449001661>
+- 介绍：Meta Muse Ember 1.1（free）是 Meta 推出的轻量级执行模型，也是 Muse Ember 的后续版本，定位为其最小、最高效的多模态模型，面向高吞吐的智能体工作流执行场景，例如编码子任务、工具调用与文档处理。该模型每任务成本约为此前版本的一半，已在 Agent、编码与多模态评测上提升表现。当前提供免费版本，支持 104 万 token 上下文，可处理文本、图像、视频、文件与音频输入，仅输出文本。
+- 要点：Meta 最小的多模态模型，专为高吞吐智能体工作流执行设计；Muse Ember 的升级版，每任务成本降低约一半；104 万 token 上下文，支持文本、图像、视频、文件、音频输入；免费端点存在速率限制，由两家供应商提供
+- 注意：材料未给出完整 benchmark 数据；免费版具体限流细则需查阅 OpenRouter rate limit 文档。
+- 链接：[平台页](https://openrouter.ai/meta/muse-ember-1.1:free) ｜ <https://dev.meta.ai/models/muse-ember> ｜ <https://venturebeat.com/technology/meta-launches-updated-small-proprietary-model-muse-ember-1-1-cutting-per-task-costs-in-half> ｜ <https://tech.yahoo.com/ai/meta-ai/articles/metas-muse-ember-1-1-011000838.html>
 
 ## 🗑️ 移除 (1)
 - [stealth/tinsel-alpha](https://openrouter.ai/stealth/tinsel-alpha)（最后出现：2026-12-08）
