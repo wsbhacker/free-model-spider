@@ -4,9 +4,30 @@
   "display_name": "OpenRouter",
   "date": "2026-12-10",
   "baseline_date": "2026-12-09",
-  "total": 14,
+  "total": 13,
   "added": [],
-  "removed": [],
+  "removed": [
+    {
+      "source": "openrouter",
+      "id": "particle-ai/particle-1:free",
+      "name": "Particle AI: Particle-1 (free)",
+      "context_length": 1048576,
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "created": 1793207893,
+      "description": "Particle-1 is a token-efficient agentic coding model from Particle AI, post-trained on DeepSeek V4.1 Flash. It is suited for software engineering work such as terminal workflows, codebase changes, and data...",
+      "links": {
+        "platform_page": "https://openrouter.ai/particle-ai/particle-1:free",
+        "hugging_face": ""
+      },
+      "page_url": "https://openrouter.ai/particle-ai/particle-1:free"
+    }
+  ],
   "unchanged": [
     {
       "source": "openrouter",
@@ -214,26 +235,6 @@
         "hugging_face": "nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16"
       },
       "page_url": "https://openrouter.ai/nvidia/nemotron-3.5-super-vl:free"
-    },
-    {
-      "source": "openrouter",
-      "id": "particle-ai/particle-1:free",
-      "name": "Particle AI: Particle-1 (free)",
-      "context_length": 1048576,
-      "input_modalities": [
-        "text",
-        "image"
-      ],
-      "output_modalities": [
-        "text"
-      ],
-      "created": 1793207893,
-      "description": "Particle-1 is a token-efficient agentic coding model from Particle AI, post-trained on DeepSeek V4.1 Flash. It is suited for software engineering work such as terminal workflows, codebase changes, and data...",
-      "links": {
-        "platform_page": "https://openrouter.ai/particle-ai/particle-1:free",
-        "hugging_face": ""
-      },
-      "page_url": "https://openrouter.ai/particle-ai/particle-1:free"
     },
     {
       "source": "openrouter",

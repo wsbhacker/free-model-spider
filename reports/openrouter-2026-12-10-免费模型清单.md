@@ -1,13 +1,13 @@
 # OpenRouter 免费模型清单 2026-12-10
-> 免费 14 个（2026-12-09：+0 / -0）
+> 免费 13 个（2026-12-09：+0 / -1）
 
 ## 🆕 新增——无变化
 - 无
 
-## 🗑️ 移除——无变化
-- 无
+## 🗑️ 移除 (1)
+- [particle-ai/particle-1:free](https://openrouter.ai/particle-ai/particle-1:free)（最后出现：2026-12-09）
 
-## 📋 无变化 (14)
+## 📋 无变化 (13)
 | 模型 | 名称 | 上下文 | 模态 |
 |---|---|---|---|
 | [google/gemma-4-26b-a4b-it:free](https://openrouter.ai/google/gemma-4-26b-a4b-it:free) | Google: Gemma 4 26B A4B  (free) | 262,144 | image、text、video→text |
@@ -20,7 +20,6 @@
 | [nvidia/nemotron-3-ultra-550b-a55b:free](https://openrouter.ai/nvidia/nemotron-3-ultra-550b-a55b:free) | NVIDIA: Nemotron 3 Ultra (free) | 1,000,000 | text→text |
 | [nvidia/nemotron-3.5-lightning:free](https://openrouter.ai/nvidia/nemotron-3.5-lightning:free) | NVIDIA: Nemotron 3.5 Lightning (free) | 1,000,000 | text→text |
 | [nvidia/nemotron-3.5-super-vl:free](https://openrouter.ai/nvidia/nemotron-3.5-super-vl:free) | NVIDIA: Nemotron 3.5 Super VL (free) | 1,000,000 | text、image、video→text |
-| [particle-ai/particle-1:free](https://openrouter.ai/particle-ai/particle-1:free) | Particle AI: Particle-1 (free) | 1,048,576 | text、image→text |
 | [recursive/flint-v1.1:free](https://openrouter.ai/recursive/flint-v1.1:free) | Recursive: Flint 1.1 (free) | 262,144 | text→text |
 | [scaledown/toolcall:free](https://openrouter.ai/scaledown/toolcall:free) | ScaleDown: Toolcall (free) | 1,000,000 | text→text |
 | [~recursive/flint-latest:free](https://openrouter.ai/~recursive/flint-latest:free) | Recursive: Flint Latest (free) | 262,144 | text→text |
