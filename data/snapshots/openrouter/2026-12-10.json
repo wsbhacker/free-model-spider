@@ -1,0 +1,1437 @@
+{
+  "source": "openrouter",
+  "date": "2026-12-10",
+  "count": 14,
+  "models": [
+    {
+      "source": "openrouter",
+      "id": "google/gemma-4-26b-a4b-it:free",
+      "name": "Google: Gemma 4 26B A4B  (free)",
+      "context_length": 262144,
+      "input_modalities": [
+        "image",
+        "text",
+        "video"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "created": 1775227989,
+      "description": "Gemma 4 26B A4B IT is an instruction-tuned Mixture-of-Experts (MoE) model from Google DeepMind. Despite 25.2B total parameters, only 3.8B activate per token during inference — delivering near-31B quality at...",
+      "links": {
+        "platform_page": "https://openrouter.ai/google/gemma-4-26b-a4b-it:free",
+        "hugging_face": "google/gemma-4-26B-A4B-it"
+      },
+      "raw": {
+        "id": "google/gemma-4-26b-a4b-it:free",
+        "canonical_slug": "google/gemma-4-26b-a4b-it-20260403",
+        "hugging_face_id": "google/gemma-4-26B-A4B-it",
+        "is_open_weight": true,
+        "name": "Google: Gemma 4 26B A4B  (free)",
+        "created": 1775227989,
+        "context_length": 262144,
+        "architecture": {
+          "modality": "text+image+video->text",
+          "input_modalities": [
+            "image",
+            "text",
+            "video"
+          ],
+          "output_modalities": [
+            "text"
+          ],
+          "tokenizer": "Gemma",
+          "instruct_type": null
+        },
+        "pricing": {
+          "prompt": "0",
+          "completion": "0"
+        },
+        "top_provider": {
+          "context_length": 262144,
+          "max_completion_tokens": 32768,
+          "is_moderated": false
+        },
+        "per_request_limits": null,
+        "supported_parameters": [
+          "include_reasoning",
+          "max_tokens",
+          "reasoning",
+          "response_format",
+          "seed",
+          "temperature",
+          "tool_choice",
+          "tools",
+          "top_p"
+        ],
+        "default_parameters": {
+          "temperature": 1,
+          "top_p": 0.95,
+          "top_k": 64
+        },
+        "supported_voices": null,
+        "knowledge_cutoff": null,
+        "expiration_date": null,
+        "links": {
+          "details": "/api/v1/models/google/gemma-4-26b-a4b-it-20260403/endpoints"
+        },
+        "endpoints": [
+          "/api/v1/chat/completions",
+          "/api/v1/completions",
+          "/api/v1/messages",
+          "/api/v1/responses"
+        ],
+        "benchmarks": {
+          "design_arena": [],
+          "artificial_analysis": {
+            "intelligence_index": 4,
+            "coding_index": null,
+            "agentic_index": null,
+            "finance_and_accounting_index": 7,
+            "strategy_and_ops_index": 5,
+            "legal_index": 7,
+            "healthcare_and_medical_index": null,
+            "engineering_index": 11,
+            "economics_index": 8,
+            "cyber_index": null,
+            "openness_index": 39,
+            "multilingual_index": null,
+            "decision_index": null
+          }
+        },
+        "reasoning": {
+          "mandatory": false,
+          "default_enabled": false
+        }
+      }
+    },
+    {
+      "source": "openrouter",
+      "id": "google/gemma-4-31b-it:free",
+      "name": "Google: Gemma 4 31B (free)",
+      "context_length": 262144,
+      "input_modalities": [
+        "image",
+        "text",
+        "video"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "created": 1775148486,
+      "description": "Gemma 4 31B Instruct is Google DeepMind's 30.7B dense multimodal model supporting text and image input with text output. Features a 256K token context window, configurable thinking/reasoning mode, native function...",
+      "links": {
+        "platform_page": "https://openrouter.ai/google/gemma-4-31b-it:free",
+        "hugging_face": "google/gemma-4-31B-it"
+      },
+      "raw": {
+        "id": "google/gemma-4-31b-it:free",
+        "canonical_slug": "google/gemma-4-31b-it-20260402",
+        "hugging_face_id": "google/gemma-4-31B-it",
+        "is_open_weight": true,
+        "name": "Google: Gemma 4 31B (free)",
+        "created": 1775148486,
+        "context_length": 262144,
+        "architecture": {
+          "modality": "text+image+video->text",
+          "input_modalities": [
+            "image",
+            "text",
+            "video"
+          ],
+          "output_modalities": [
+            "text"
+          ],
+          "tokenizer": "Gemma",
+          "instruct_type": null
+        },
+        "pricing": {
+          "prompt": "0",
+          "completion": "0"
+        },
+        "top_provider": {
+          "context_length": 262144,
+          "max_completion_tokens": 32768,
+          "is_moderated": false
+        },
+        "per_request_limits": null,
+        "supported_parameters": [
+          "include_reasoning",
+          "max_tokens",
+          "reasoning",
+          "response_format",
+          "seed",
+          "temperature",
+          "tool_choice",
+          "tools",
+          "top_p"
+        ],
+        "default_parameters": {
+          "temperature": 1,
+          "top_p": 0.95,
+          "top_k": 64,
+          "frequency_penalty": null,
+          "presence_penalty": null,
+          "repetition_penalty": null
+        },
+        "supported_voices": null,
+        "knowledge_cutoff": null,
+        "expiration_date": null,
+        "links": {
+          "details": "/api/v1/models/google/gemma-4-31b-it-20260402/endpoints"
+        },
+        "endpoints": [
+          "/api/v1/chat/completions",
+          "/api/v1/completions",
+          "/api/v1/messages",
+          "/api/v1/responses"
+        ],
+        "benchmarks": {
+          "design_arena": [],
+          "artificial_analysis": {
+            "intelligence_index": 4,
+            "coding_index": null,
+            "agentic_index": null,
+            "finance_and_accounting_index": 8,
+            "strategy_and_ops_index": 7,
+            "legal_index": 7,
+            "healthcare_and_medical_index": null,
+            "engineering_index": 12,
+            "economics_index": 10,
+            "cyber_index": null,
+            "openness_index": 39,
+            "multilingual_index": null,
+            "decision_index": null
+          }
+        },
+        "reasoning": {
+          "mandatory": false,
+          "default_enabled": false
+        }
+      }
+    },
+    {
+      "source": "openrouter",
+      "id": "google/lyria-3-clip-preview",
+      "name": "Google: Lyria 3 Clip Preview",
+      "context_length": 1048576,
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "output_modalities": [
+        "text",
+        "audio"
+      ],
+      "created": 1774907255,
+      "description": "30 second duration clips are priced at $0.04 per clip. Lyria 3 is Google's family of music generation models, available through the Gemini API. With Lyria 3, you can generate...",
+      "links": {
+        "platform_page": "https://openrouter.ai/google/lyria-3-clip-preview",
+        "hugging_face": ""
+      },
+      "raw": {
+        "id": "google/lyria-3-clip-preview",
+        "canonical_slug": "google/lyria-3-clip-preview-20260330",
+        "hugging_face_id": null,
+        "is_open_weight": false,
+        "name": "Google: Lyria 3 Clip Preview",
+        "created": 1774907255,
+        "context_length": 1048576,
+        "architecture": {
+          "modality": "text+image->text+audio",
+          "input_modalities": [
+            "text",
+            "image"
+          ],
+          "output_modalities": [
+            "text",
+            "audio"
+          ],
+          "tokenizer": "Other",
+          "instruct_type": null
+        },
+        "pricing": {
+          "prompt": "0",
+          "completion": "0"
+        },
+        "top_provider": {
+          "context_length": 1048576,
+          "max_completion_tokens": 65536,
+          "is_moderated": false
+        },
+        "per_request_limits": null,
+        "supported_parameters": [
+          "max_tokens",
+          "response_format",
+          "seed",
+          "temperature",
+          "top_p"
+        ],
+        "default_parameters": {
+          "temperature": null,
+          "top_p": null,
+          "top_k": null,
+          "frequency_penalty": null,
+          "presence_penalty": null,
+          "repetition_penalty": null
+        },
+        "supported_voices": null,
+        "knowledge_cutoff": null,
+        "expiration_date": null,
+        "links": {
+          "details": "/api/v1/models/google/lyria-3-clip-preview-20260330/endpoints"
+        },
+        "endpoints": [
+          "/api/v1/chat/completions",
+          "/api/v1/completions",
+          "/api/v1/messages",
+          "/api/v1/responses"
+        ]
+      }
+    },
+    {
+      "source": "openrouter",
+      "id": "google/lyria-3-pro-preview",
+      "name": "Google: Lyria 3 Pro Preview",
+      "context_length": 1048576,
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "output_modalities": [
+        "text",
+        "audio"
+      ],
+      "created": 1774907286,
+      "description": "Full-length songs are priced at $0.08 per song. Lyria 3 is Google's family of music generation models, available through the Gemini API. With Lyria 3, you can generate high-quality, 48kHz...",
+      "links": {
+        "platform_page": "https://openrouter.ai/google/lyria-3-pro-preview",
+        "hugging_face": ""
+      },
+      "raw": {
+        "id": "google/lyria-3-pro-preview",
+        "canonical_slug": "google/lyria-3-pro-preview-20260330",
+        "hugging_face_id": null,
+        "is_open_weight": false,
+        "name": "Google: Lyria 3 Pro Preview",
+        "created": 1774907286,
+        "context_length": 1048576,
+        "architecture": {
+          "modality": "text+image->text+audio",
+          "input_modalities": [
+            "text",
+            "image"
+          ],
+          "output_modalities": [
+            "text",
+            "audio"
+          ],
+          "tokenizer": "Other",
+          "instruct_type": null
+        },
+        "pricing": {
+          "prompt": "0",
+          "completion": "0"
+        },
+        "top_provider": {
+          "context_length": 1048576,
+          "max_completion_tokens": 65536,
+          "is_moderated": false
+        },
+        "per_request_limits": null,
+        "supported_parameters": [
+          "max_tokens",
+          "response_format",
+          "seed",
+          "temperature",
+          "top_p"
+        ],
+        "default_parameters": {
+          "temperature": null,
+          "top_p": null,
+          "top_k": null,
+          "frequency_penalty": null,
+          "presence_penalty": null,
+          "repetition_penalty": null
+        },
+        "supported_voices": null,
+        "knowledge_cutoff": null,
+        "expiration_date": null,
+        "links": {
+          "details": "/api/v1/models/google/lyria-3-pro-preview-20260330/endpoints"
+        },
+        "endpoints": [
+          "/api/v1/chat/completions",
+          "/api/v1/completions",
+          "/api/v1/messages",
+          "/api/v1/responses"
+        ]
+      }
+    },
+    {
+      "source": "openrouter",
+      "id": "liquid/lfm-3-1.7b:free",
+      "name": "LiquidAI: LFM3-1.7B (free)",
+      "context_length": 262144,
+      "input_modalities": [
+        "text"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "created": 1794009477,
+      "description": "A compact 1.7B-parameter text model with a 256K-token context, post-trained for agents, tool calling, and structured outputs. It reasons before it answers. Prompts and outputs may be retained and used...",
+      "links": {
+        "platform_page": "https://openrouter.ai/liquid/lfm-3-1.7b:free",
+        "hugging_face": "LiquidAI/LFM3-1.7B"
+      },
+      "raw": {
+        "id": "liquid/lfm-3-1.7b:free",
+        "canonical_slug": "liquid/lfm-3-1.7b-20261106",
+        "hugging_face_id": "LiquidAI/LFM3-1.7B",
+        "is_open_weight": true,
+        "name": "LiquidAI: LFM3-1.7B (free)",
+        "created": 1794009477,
+        "context_length": 262144,
+        "architecture": {
+          "modality": "text->text",
+          "input_modalities": [
+            "text"
+          ],
+          "output_modalities": [
+            "text"
+          ],
+          "tokenizer": "Other",
+          "instruct_type": null
+        },
+        "pricing": {
+          "prompt": "0",
+          "completion": "0"
+        },
+        "top_provider": {
+          "context_length": 262144,
+          "max_completion_tokens": 8192,
+          "is_moderated": false
+        },
+        "per_request_limits": null,
+        "supported_parameters": [
+          "frequency_penalty",
+          "include_reasoning",
+          "logprobs",
+          "max_completion_tokens",
+          "max_tokens",
+          "min_p",
+          "presence_penalty",
+          "reasoning",
+          "repetition_penalty",
+          "response_format",
+          "seed",
+          "stop",
+          "structured_outputs",
+          "temperature",
+          "tool_choice",
+          "tools",
+          "top_k",
+          "top_logprobs",
+          "top_p"
+        ],
+        "default_parameters": {
+          "temperature": 0.1,
+          "top_k": 50,
+          "repetition_penalty": 1.1
+        },
+        "supported_voices": null,
+        "knowledge_cutoff": null,
+        "expiration_date": null,
+        "links": {
+          "details": "/api/v1/models/liquid/lfm-3-1.7b-20261106/endpoints"
+        },
+        "endpoints": [
+          "/api/v1/chat/completions",
+          "/api/v1/completions",
+          "/api/v1/messages",
+          "/api/v1/responses"
+        ],
+        "benchmarks": {
+          "design_arena": [],
+          "artificial_analysis": {
+            "intelligence_index": 6,
+            "coding_index": null,
+            "agentic_index": null,
+            "finance_and_accounting_index": 17,
+            "strategy_and_ops_index": 9,
+            "legal_index": 16,
+            "healthcare_and_medical_index": null,
+            "engineering_index": 16,
+            "economics_index": 16,
+            "cyber_index": null,
+            "openness_index": 39,
+            "multilingual_index": null,
+            "decision_index": null
+          }
+        },
+        "reasoning": {
+          "mandatory": true
+        }
+      }
+    },
+    {
+      "source": "openrouter",
+      "id": "meta/muse-ember-1.1:free",
+      "name": "Meta: Muse Ember 1.1 (free)",
+      "context_length": 1048576,
+      "input_modalities": [
+        "text",
+        "image",
+        "video",
+        "file",
+        "audio"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "created": 1796741635,
+      "description": "Muse Ember 1.1 is a lightweight execution model from Meta and the successor to [Muse Ember](/meta/muse-ember). It is suited for high-volume coding and agent work, such as coding subtasks, document...",
+      "links": {
+        "platform_page": "https://openrouter.ai/meta/muse-ember-1.1:free",
+        "hugging_face": ""
+      },
+      "raw": {
+        "id": "meta/muse-ember-1.1:free",
+        "canonical_slug": "meta/muse-ember-1.1-20261208",
+        "hugging_face_id": null,
+        "is_open_weight": false,
+        "name": "Meta: Muse Ember 1.1 (free)",
+        "created": 1796741635,
+        "context_length": 1048576,
+        "architecture": {
+          "modality": "text+image+file+audio+video->text",
+          "input_modalities": [
+            "text",
+            "image",
+            "video",
+            "file",
+            "audio"
+          ],
+          "output_modalities": [
+            "text"
+          ],
+          "tokenizer": "Other",
+          "instruct_type": null
+        },
+        "pricing": {
+          "prompt": "0",
+          "completion": "0"
+        },
+        "top_provider": {
+          "context_length": 1048576,
+          "max_completion_tokens": 524288,
+          "is_moderated": false
+        },
+        "per_request_limits": null,
+        "supported_parameters": [
+          "include_reasoning",
+          "max_tokens",
+          "reasoning",
+          "reasoning_effort",
+          "repetition_penalty",
+          "response_format",
+          "seed",
+          "structured_outputs",
+          "temperature",
+          "tool_choice",
+          "tools",
+          "top_k",
+          "top_p"
+        ],
+        "default_parameters": {},
+        "supported_voices": null,
+        "knowledge_cutoff": null,
+        "expiration_date": null,
+        "links": {
+          "details": "/api/v1/models/meta/muse-ember-1.1-20261208/endpoints"
+        },
+        "endpoints": [
+          "/api/v1/chat/completions",
+          "/api/v1/completions",
+          "/api/v1/messages",
+          "/api/v1/responses"
+        ],
+        "reasoning": {
+          "mandatory": true,
+          "supported_efforts": [
+            "max",
+            "xhigh",
+            "high",
+            "medium",
+            "low",
+            "minimal"
+          ],
+          "default_effort": "max"
+        }
+      }
+    },
+    {
+      "source": "openrouter",
+      "id": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+      "name": "NVIDIA: Nemotron 3 Nano Omni (free)",
+      "context_length": 256000,
+      "input_modalities": [
+        "text",
+        "audio",
+        "image",
+        "video"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "created": 1777393095,
+      "description": "NVIDIA Nemotron™ 3 Nano Omni is a 30B-A3B open multimodal model designed to function as a perception and context sub-agent in enterprise agent systems. It accepts text, image, video, and...",
+      "links": {
+        "platform_page": "https://openrouter.ai/nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+        "hugging_face": "nvidia/Nemotron-3-Nano-Omni-30B-A3B-Reasoning-BF16"
+      },
+      "raw": {
+        "id": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+        "canonical_slug": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning-20260428",
+        "hugging_face_id": "nvidia/Nemotron-3-Nano-Omni-30B-A3B-Reasoning-BF16",
+        "is_open_weight": true,
+        "name": "NVIDIA: Nemotron 3 Nano Omni (free)",
+        "created": 1777393095,
+        "context_length": 256000,
+        "architecture": {
+          "modality": "text+image+audio+video->text",
+          "input_modalities": [
+            "text",
+            "audio",
+            "image",
+            "video"
+          ],
+          "output_modalities": [
+            "text"
+          ],
+          "tokenizer": "Other",
+          "instruct_type": null
+        },
+        "pricing": {
+          "prompt": "0",
+          "completion": "0"
+        },
+        "top_provider": {
+          "context_length": 256000,
+          "max_completion_tokens": 65536,
+          "is_moderated": false
+        },
+        "per_request_limits": null,
+        "supported_parameters": [
+          "include_reasoning",
+          "max_tokens",
+          "reasoning",
+          "seed",
+          "temperature",
+          "tool_choice",
+          "tools",
+          "top_p"
+        ],
+        "default_parameters": {
+          "temperature": 0.6,
+          "top_p": 0.95,
+          "top_k": null,
+          "frequency_penalty": null,
+          "presence_penalty": null,
+          "repetition_penalty": null
+        },
+        "supported_voices": null,
+        "knowledge_cutoff": null,
+        "expiration_date": null,
+        "links": {
+          "details": "/api/v1/models/nvidia/nemotron-3-nano-omni-30b-a3b-reasoning-20260428/endpoints"
+        },
+        "endpoints": [
+          "/api/v1/chat/completions",
+          "/api/v1/completions",
+          "/api/v1/messages",
+          "/api/v1/responses"
+        ],
+        "benchmarks": {
+          "design_arena": [],
+          "artificial_analysis": {
+            "intelligence_index": null,
+            "coding_index": null,
+            "agentic_index": null,
+            "finance_and_accounting_index": null,
+            "strategy_and_ops_index": null,
+            "legal_index": null,
+            "healthcare_and_medical_index": null,
+            "engineering_index": null,
+            "economics_index": null,
+            "cyber_index": null,
+            "openness_index": 56,
+            "multilingual_index": null,
+            "decision_index": null
+          }
+        },
+        "reasoning": {
+          "mandatory": false,
+          "default_enabled": true,
+          "supports_max_tokens": true
+        }
+      }
+    },
+    {
+      "source": "openrouter",
+      "id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "name": "NVIDIA: Nemotron 3 Ultra (free)",
+      "context_length": 1000000,
+      "input_modalities": [
+        "text"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "created": 1780551208,
+      "description": "NVIDIA Nemotron 3 Ultra is an open frontier-reasoning and orchestration model from NVIDIA, with 55B active parameters out of 550B total (MoE). Built on a hybrid Transformer-Mamba mixture-of-experts architecture, it...",
+      "links": {
+        "platform_page": "https://openrouter.ai/nvidia/nemotron-3-ultra-550b-a55b:free",
+        "hugging_face": "nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16"
+      },
+      "raw": {
+        "id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+        "canonical_slug": "nvidia/nemotron-3-ultra-550b-a55b-20260604",
+        "hugging_face_id": "nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16",
+        "is_open_weight": true,
+        "name": "NVIDIA: Nemotron 3 Ultra (free)",
+        "created": 1780551208,
+        "context_length": 1000000,
+        "architecture": {
+          "modality": "text->text",
+          "input_modalities": [
+            "text"
+          ],
+          "output_modalities": [
+            "text"
+          ],
+          "tokenizer": "Other",
+          "instruct_type": null
+        },
+        "pricing": {
+          "prompt": "0",
+          "completion": "0"
+        },
+        "top_provider": {
+          "context_length": 1000000,
+          "max_completion_tokens": 65536,
+          "is_moderated": false
+        },
+        "per_request_limits": null,
+        "supported_parameters": [
+          "include_reasoning",
+          "max_tokens",
+          "reasoning",
+          "reasoning_effort",
+          "seed",
+          "temperature",
+          "tool_choice",
+          "tools",
+          "top_p"
+        ],
+        "default_parameters": {
+          "temperature": 1,
+          "top_p": 0.95,
+          "top_k": null,
+          "frequency_penalty": null,
+          "presence_penalty": null,
+          "repetition_penalty": null
+        },
+        "supported_voices": null,
+        "knowledge_cutoff": null,
+        "expiration_date": null,
+        "links": {
+          "details": "/api/v1/models/nvidia/nemotron-3-ultra-550b-a55b-20260604/endpoints"
+        },
+        "endpoints": [
+          "/api/v1/chat/completions",
+          "/api/v1/completions",
+          "/api/v1/messages",
+          "/api/v1/responses"
+        ],
+        "benchmarks": {
+          "design_arena": [
+            {
+              "arena": "agents",
+              "category": "pdf",
+              "elo": 1119,
+              "win_rate": 38.2,
+              "rank": 42
+            },
+            {
+              "arena": "agents",
+              "category": "spreadsheet",
+              "elo": 1160,
+              "win_rate": 47.6,
+              "rank": 22
+            },
+            {
+              "arena": "models",
+              "category": "3d",
+              "elo": 1081,
+              "win_rate": 36.8,
+              "rank": 98
+            },
+            {
+              "arena": "models",
+              "category": "asciiart",
+              "elo": 1088,
+              "win_rate": 39.2,
+              "rank": 67
+            },
+            {
+              "arena": "models",
+              "category": "codecategories",
+              "elo": 1182,
+              "win_rate": 34.9,
+              "rank": 101
+            },
+            {
+              "arena": "models",
+              "category": "dataviz",
+              "elo": 1135,
+              "win_rate": 37.6,
+              "rank": 94
+            },
+            {
+              "arena": "models",
+              "category": "gamedev",
+              "elo": 1097,
+              "win_rate": 34.3,
+              "rank": 95
+            },
+            {
+              "arena": "models",
+              "category": "svg",
+              "elo": 1113,
+              "win_rate": 32,
+              "rank": 81
+            },
+            {
+              "arena": "models",
+              "category": "uicomponent",
+              "elo": 1118,
+              "win_rate": 35.3,
+              "rank": 98
+            },
+            {
+              "arena": "models",
+              "category": "website",
+              "elo": 1180,
+              "win_rate": 34.5,
+              "rank": 104
+            }
+          ],
+          "artificial_analysis": {
+            "intelligence_index": 12,
+            "coding_index": null,
+            "agentic_index": null,
+            "finance_and_accounting_index": 24,
+            "strategy_and_ops_index": 15,
+            "legal_index": 23,
+            "healthcare_and_medical_index": 18,
+            "engineering_index": 23,
+            "economics_index": 24,
+            "cyber_index": 13,
+            "openness_index": 83,
+            "multilingual_index": null,
+            "decision_index": null
+          }
+        },
+        "reasoning": {
+          "mandatory": false,
+          "default_enabled": true,
+          "supports_max_tokens": true,
+          "supported_efforts": [
+            "high",
+            "medium",
+            "none"
+          ],
+          "default_effort": "high"
+        }
+      }
+    },
+    {
+      "source": "openrouter",
+      "id": "nvidia/nemotron-3.5-lightning:free",
+      "name": "NVIDIA: Nemotron 3.5 Lightning (free)",
+      "context_length": 1000000,
+      "input_modalities": [
+        "text"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "created": 1786452751,
+      "description": "NVIDIA Nemotron 3.5 Lightning is an open mixture-of-experts model from NVIDIA, with 3B active parameters out of 30B total. It is suited for high-throughput agentic workloads and specialized tasks that...",
+      "links": {
+        "platform_page": "https://openrouter.ai/nvidia/nemotron-3.5-lightning:free",
+        "hugging_face": "nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16"
+      },
+      "raw": {
+        "id": "nvidia/nemotron-3.5-lightning:free",
+        "canonical_slug": "nvidia/nemotron-3.5-lightning-20260807",
+        "hugging_face_id": "nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16",
+        "is_open_weight": true,
+        "name": "NVIDIA: Nemotron 3.5 Lightning (free)",
+        "created": 1786452751,
+        "context_length": 1000000,
+        "architecture": {
+          "modality": "text->text",
+          "input_modalities": [
+            "text"
+          ],
+          "output_modalities": [
+            "text"
+          ],
+          "tokenizer": "Other",
+          "instruct_type": null
+        },
+        "pricing": {
+          "prompt": "0",
+          "completion": "0"
+        },
+        "top_provider": {
+          "context_length": 1000000,
+          "max_completion_tokens": 65536,
+          "is_moderated": false
+        },
+        "per_request_limits": null,
+        "supported_parameters": [
+          "include_reasoning",
+          "max_tokens",
+          "reasoning",
+          "seed",
+          "temperature",
+          "tool_choice",
+          "tools",
+          "top_p"
+        ],
+        "default_parameters": {},
+        "supported_voices": null,
+        "knowledge_cutoff": null,
+        "expiration_date": null,
+        "links": {
+          "details": "/api/v1/models/nvidia/nemotron-3.5-lightning-20260807/endpoints"
+        },
+        "endpoints": [
+          "/api/v1/chat/completions",
+          "/api/v1/completions",
+          "/api/v1/messages",
+          "/api/v1/responses"
+        ],
+        "benchmarks": {
+          "design_arena": [],
+          "artificial_analysis": {
+            "intelligence_index": 6,
+            "coding_index": null,
+            "agentic_index": null,
+            "finance_and_accounting_index": 15,
+            "strategy_and_ops_index": 7,
+            "legal_index": 14,
+            "healthcare_and_medical_index": 9,
+            "engineering_index": 15,
+            "economics_index": 15,
+            "cyber_index": null,
+            "openness_index": 83,
+            "multilingual_index": null,
+            "decision_index": null
+          }
+        },
+        "reasoning": {
+          "mandatory": false
+        }
+      }
+    },
+    {
+      "source": "openrouter",
+      "id": "nvidia/nemotron-3.5-super-vl:free",
+      "name": "NVIDIA: Nemotron 3.5 Super VL (free)",
+      "context_length": 1000000,
+      "input_modalities": [
+        "text",
+        "image",
+        "video"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "created": 1792076662,
+      "description": "NVIDIA Nemotron 3.5 Super VL is an open multimodal mixture-of-experts model from NVIDIA, with 12B active parameters out of 120B total. It takes text, images, documents, GUI screenshots, and video...",
+      "links": {
+        "platform_page": "https://openrouter.ai/nvidia/nemotron-3.5-super-vl:free",
+        "hugging_face": "nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16"
+      },
+      "raw": {
+        "id": "nvidia/nemotron-3.5-super-vl:free",
+        "canonical_slug": "nvidia/nemotron-3.5-super-vl-20261015",
+        "hugging_face_id": "nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16",
+        "is_open_weight": true,
+        "name": "NVIDIA: Nemotron 3.5 Super VL (free)",
+        "created": 1792076662,
+        "context_length": 1000000,
+        "architecture": {
+          "modality": "text+image+video->text",
+          "input_modalities": [
+            "text",
+            "image",
+            "video"
+          ],
+          "output_modalities": [
+            "text"
+          ],
+          "tokenizer": "Other",
+          "instruct_type": null
+        },
+        "pricing": {
+          "prompt": "0",
+          "completion": "0"
+        },
+        "top_provider": {
+          "context_length": 1000000,
+          "max_completion_tokens": 131072,
+          "is_moderated": false
+        },
+        "per_request_limits": null,
+        "supported_parameters": [
+          "include_reasoning",
+          "max_tokens",
+          "reasoning",
+          "response_format",
+          "seed",
+          "structured_outputs",
+          "temperature",
+          "tool_choice",
+          "tools",
+          "top_p"
+        ],
+        "default_parameters": {},
+        "supported_voices": null,
+        "knowledge_cutoff": null,
+        "expiration_date": null,
+        "links": {
+          "details": "/api/v1/models/nvidia/nemotron-3.5-super-vl-20261015/endpoints"
+        },
+        "endpoints": [
+          "/api/v1/chat/completions",
+          "/api/v1/completions",
+          "/api/v1/messages",
+          "/api/v1/responses"
+        ],
+        "benchmarks": {
+          "design_arena": [
+            {
+              "arena": "agents",
+              "category": "codetovideo",
+              "elo": 912,
+              "win_rate": 21.4,
+              "rank": 35
+            },
+            {
+              "arena": "agents",
+              "category": "pdf",
+              "elo": 1089,
+              "win_rate": 35.6,
+              "rank": 46
+            },
+            {
+              "arena": "models",
+              "category": "3d",
+              "elo": 1069,
+              "win_rate": 26,
+              "rank": 101
+            },
+            {
+              "arena": "models",
+              "category": "codecategories",
+              "elo": 1187,
+              "win_rate": 31.4,
+              "rank": 96
+            },
+            {
+              "arena": "models",
+              "category": "dataviz",
+              "elo": 1100,
+              "win_rate": 28.3,
+              "rank": 109
+            },
+            {
+              "arena": "models",
+              "category": "gamedev",
+              "elo": 1060,
+              "win_rate": 26.3,
+              "rank": 108
+            },
+            {
+              "arena": "models",
+              "category": "svg",
+              "elo": 1116,
+              "win_rate": 25.9,
+              "rank": 79
+            },
+            {
+              "arena": "models",
+              "category": "uicomponent",
+              "elo": 1128,
+              "win_rate": 31.2,
+              "rank": 90
+            },
+            {
+              "arena": "models",
+              "category": "website",
+              "elo": 1203,
+              "win_rate": 34.1,
+              "rank": 97
+            }
+          ],
+          "artificial_analysis": {
+            "intelligence_index": 14,
+            "coding_index": null,
+            "agentic_index": null,
+            "finance_and_accounting_index": 27,
+            "strategy_and_ops_index": 22,
+            "legal_index": 25,
+            "healthcare_and_medical_index": 21,
+            "engineering_index": 23,
+            "economics_index": 26,
+            "cyber_index": null,
+            "openness_index": 83,
+            "multilingual_index": null,
+            "decision_index": null
+          }
+        },
+        "reasoning": {
+          "mandatory": false
+        }
+      }
+    },
+    {
+      "source": "openrouter",
+      "id": "particle-ai/particle-1:free",
+      "name": "Particle AI: Particle-1 (free)",
+      "context_length": 1048576,
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "created": 1793207893,
+      "description": "Particle-1 is a token-efficient agentic coding model from Particle AI, post-trained on DeepSeek V4.1 Flash. It is suited for software engineering work such as terminal workflows, codebase changes, and data...",
+      "links": {
+        "platform_page": "https://openrouter.ai/particle-ai/particle-1:free",
+        "hugging_face": ""
+      },
+      "raw": {
+        "id": "particle-ai/particle-1:free",
+        "canonical_slug": "particle-ai/particle-1-20261027",
+        "hugging_face_id": null,
+        "is_open_weight": false,
+        "name": "Particle AI: Particle-1 (free)",
+        "created": 1793207893,
+        "context_length": 1048576,
+        "architecture": {
+          "modality": "text+image->text",
+          "input_modalities": [
+            "text",
+            "image"
+          ],
+          "output_modalities": [
+            "text"
+          ],
+          "tokenizer": "Other",
+          "instruct_type": null
+        },
+        "pricing": {
+          "prompt": "0",
+          "completion": "0"
+        },
+        "top_provider": {
+          "context_length": 1048576,
+          "max_completion_tokens": 943718,
+          "is_moderated": false
+        },
+        "per_request_limits": null,
+        "supported_parameters": [
+          "frequency_penalty",
+          "include_reasoning",
+          "logit_bias",
+          "logprobs",
+          "max_tokens",
+          "min_p",
+          "presence_penalty",
+          "reasoning",
+          "reasoning_effort",
+          "repetition_penalty",
+          "response_format",
+          "seed",
+          "stop",
+          "structured_outputs",
+          "temperature",
+          "tool_choice",
+          "tools",
+          "top_k",
+          "top_logprobs",
+          "top_p"
+        ],
+        "default_parameters": {},
+        "supported_voices": null,
+        "knowledge_cutoff": null,
+        "expiration_date": null,
+        "links": {
+          "details": "/api/v1/models/particle-ai/particle-1-20261027/endpoints"
+        },
+        "endpoints": [
+          "/api/v1/chat/completions",
+          "/api/v1/completions",
+          "/api/v1/messages",
+          "/api/v1/responses"
+        ],
+        "reasoning": {
+          "mandatory": false,
+          "default_enabled": true,
+          "supported_efforts": [
+            "max",
+            "xhigh",
+            "high",
+            "medium",
+            "low",
+            "minimal",
+            "none"
+          ],
+          "default_effort": "high"
+        }
+      }
+    },
+    {
+      "source": "openrouter",
+      "id": "recursive/flint-v1.1:free",
+      "name": "Recursive: Flint 1.1 (free)",
+      "context_length": 262144,
+      "input_modalities": [
+        "text"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "created": 1796248465,
+      "description": "Flint 1.1 is an open-weight mixture-of-experts model from Recursive, with about 2.5B active parameters out of 39.8B total, built for coding agents. It improves agentic coding, multi-turn tool use, and...",
+      "links": {
+        "platform_page": "https://openrouter.ai/recursive/flint-v1.1:free",
+        "hugging_face": "RecursiveSI/flint-v1.1"
+      },
+      "raw": {
+        "id": "recursive/flint-v1.1:free",
+        "canonical_slug": "recursive/flint-v1.1-20261202",
+        "hugging_face_id": "RecursiveSI/flint-v1.1",
+        "is_open_weight": true,
+        "name": "Recursive: Flint 1.1 (free)",
+        "created": 1796248465,
+        "context_length": 262144,
+        "architecture": {
+          "modality": "text->text",
+          "input_modalities": [
+            "text"
+          ],
+          "output_modalities": [
+            "text"
+          ],
+          "tokenizer": "Other",
+          "instruct_type": null
+        },
+        "pricing": {
+          "prompt": "0",
+          "completion": "0"
+        },
+        "top_provider": {
+          "context_length": 262144,
+          "max_completion_tokens": 235929,
+          "is_moderated": false
+        },
+        "per_request_limits": null,
+        "supported_parameters": [
+          "include_reasoning",
+          "logprobs",
+          "max_tokens",
+          "reasoning",
+          "response_format",
+          "seed",
+          "stop",
+          "temperature",
+          "tools",
+          "top_logprobs",
+          "top_p"
+        ],
+        "default_parameters": {},
+        "supported_voices": null,
+        "knowledge_cutoff": "2026-06-01",
+        "expiration_date": null,
+        "links": {
+          "details": "/api/v1/models/recursive/flint-v1.1-20261202/endpoints"
+        },
+        "endpoints": [
+          "/api/v1/chat/completions",
+          "/api/v1/completions",
+          "/api/v1/messages",
+          "/api/v1/responses"
+        ],
+        "reasoning": {
+          "mandatory": true
+        }
+      }
+    },
+    {
+      "source": "openrouter",
+      "id": "scaledown/toolcall:free",
+      "name": "ScaleDown: Toolcall (free)",
+      "context_length": 1000000,
+      "input_modalities": [
+        "text"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "created": 1796133865,
+      "description": "Toolcall is a Constrained Decoding Model (CDM) from ScaleDown. ScaleDown Toolcall is constrained to the tools you supply, so it never generates text or content: it only returns the tool...",
+      "links": {
+        "platform_page": "https://openrouter.ai/scaledown/toolcall:free",
+        "hugging_face": ""
+      },
+      "raw": {
+        "id": "scaledown/toolcall:free",
+        "canonical_slug": "scaledown/toolcall-20261201",
+        "hugging_face_id": null,
+        "is_open_weight": false,
+        "name": "ScaleDown: Toolcall (free)",
+        "created": 1796133865,
+        "context_length": 1000000,
+        "architecture": {
+          "modality": "text->text",
+          "input_modalities": [
+            "text"
+          ],
+          "output_modalities": [
+            "text"
+          ],
+          "tokenizer": "Other",
+          "instruct_type": null
+        },
+        "pricing": {
+          "prompt": "0",
+          "completion": "0"
+        },
+        "top_provider": {
+          "context_length": 1000000,
+          "max_completion_tokens": 900000,
+          "is_moderated": false
+        },
+        "per_request_limits": null,
+        "supported_parameters": [
+          "tool_choice",
+          "tools"
+        ],
+        "default_parameters": {},
+        "supported_voices": null,
+        "knowledge_cutoff": null,
+        "expiration_date": null,
+        "links": {
+          "details": "/api/v1/models/scaledown/toolcall-20261201/endpoints"
+        },
+        "endpoints": [
+          "/api/v1/chat/completions",
+          "/api/v1/completions",
+          "/api/v1/messages",
+          "/api/v1/responses"
+        ]
+      }
+    },
+    {
+      "source": "openrouter",
+      "id": "~recursive/flint-latest:free",
+      "name": "Recursive: Flint Latest (free)",
+      "context_length": 262144,
+      "input_modalities": [
+        "text"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "created": 1796252847,
+      "description": "This model always redirects to the latest model in the Flint family.",
+      "links": {
+        "platform_page": "https://openrouter.ai/~recursive/flint-latest:free",
+        "hugging_face": ""
+      },
+      "raw": {
+        "id": "~recursive/flint-latest:free",
+        "canonical_slug": "~recursive/flint-latest",
+        "alias_target": {
+          "slug": "recursive/flint-v1.1",
+          "name": "Recursive: Flint 1.1"
+        },
+        "hugging_face_id": null,
+        "is_open_weight": false,
+        "name": "Recursive: Flint Latest (free)",
+        "created": 1796252847,
+        "context_length": 262144,
+        "architecture": {
+          "modality": "text->text",
+          "input_modalities": [
+            "text"
+          ],
+          "output_modalities": [
+            "text"
+          ],
+          "tokenizer": "Router",
+          "instruct_type": null
+        },
+        "pricing": {
+          "prompt": "0",
+          "completion": "0"
+        },
+        "top_provider": {
+          "context_length": 262144,
+          "max_completion_tokens": 235929,
+          "is_moderated": false
+        },
+        "per_request_limits": null,
+        "supported_parameters": [
+          "include_reasoning",
+          "logprobs",
+          "max_tokens",
+          "reasoning",
+          "response_format",
+          "seed",
+          "stop",
+          "temperature",
+          "tools",
+          "top_logprobs",
+          "top_p"
+        ],
+        "default_parameters": {},
+        "supported_voices": null,
+        "knowledge_cutoff": "2026-06-01",
+        "expiration_date": null,
+        "links": {
+          "details": "/api/v1/models/~recursive/flint-latest/endpoints"
+        },
+        "endpoints": [
+          "/api/v1/chat/completions",
+          "/api/v1/completions",
+          "/api/v1/messages",
+          "/api/v1/responses"
+        ],
+        "reasoning": {
+          "mandatory": true
+        }
+      }
+    }
+  ]
+}
