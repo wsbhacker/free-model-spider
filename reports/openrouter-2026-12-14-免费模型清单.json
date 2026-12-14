@@ -4,8 +4,47 @@
   "display_name": "OpenRouter",
   "date": "2026-12-14",
   "baseline_date": "2026-12-13",
-  "total": 13,
-  "added": [],
+  "total": 15,
+  "added": [
+    {
+      "source": "openrouter",
+      "id": "z-ai/glm-5.3:free",
+      "name": "Z.ai: GLM 5.3 (free)",
+      "context_length": 1048576,
+      "input_modalities": [
+        "text"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "created": 1787086655,
+      "description": "GLM-5.3 is a large-scale reasoning model from Z.ai, built for complex software engineering and long-horizon agent tasks. It supports text input and output with a 1M-token context window, and improves...",
+      "links": {
+        "platform_page": "https://openrouter.ai/z-ai/glm-5.3:free",
+        "hugging_face": "zai-org/GLM-5.3"
+      },
+      "page_url": "https://openrouter.ai/z-ai/glm-5.3:free"
+    },
+    {
+      "source": "openrouter",
+      "id": "~z-ai/glm-latest:free",
+      "name": "Z.ai: GLM Latest (free)",
+      "context_length": 1048576,
+      "input_modalities": [
+        "text"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "created": 1787151053,
+      "description": "This model always redirects to the latest GLM model from Z.ai.",
+      "links": {
+        "platform_page": "https://openrouter.ai/~z-ai/glm-latest:free",
+        "hugging_face": ""
+      },
+      "page_url": "https://openrouter.ai/~z-ai/glm-latest:free"
+    }
+  ],
   "removed": [],
   "unchanged": [
     {
