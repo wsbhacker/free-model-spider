@@ -8,6 +8,27 @@
   "added": [
     {
       "source": "openrouter",
+      "id": "google/lyria-4",
+      "name": "Google: Lyria 4",
+      "context_length": 1048576,
+      "input_modalities": [
+        "text",
+        "audio"
+      ],
+      "output_modalities": [
+        "text",
+        "audio"
+      ],
+      "created": 1797376078,
+      "description": "Full-length songs are priced at $0.10 per song. Lyria 4 is Google's music generation model, available through the Gemini API. Generate full-length songs (45 seconds to 5 minutes) in 48...",
+      "links": {
+        "platform_page": "https://openrouter.ai/google/lyria-4",
+        "hugging_face": ""
+      },
+      "page_url": "https://openrouter.ai/google/lyria-4"
+    },
+    {
+      "source": "openrouter",
       "id": "scaledown/toolcall-fast:free",
       "name": "ScaleDown: Toolcall Fast (free)",
       "context_length": 100000,
@@ -26,7 +47,31 @@
       "page_url": "https://openrouter.ai/scaledown/toolcall-fast:free"
     }
   ],
-  "removed": [],
+  "removed": [
+    {
+      "source": "openrouter",
+      "id": "meta/muse-ember-1.1:free",
+      "name": "Meta: Muse Ember 1.1 (free)",
+      "context_length": 1048576,
+      "input_modalities": [
+        "text",
+        "image",
+        "video",
+        "file",
+        "audio"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "created": 1796741635,
+      "description": "Muse Ember 1.1 is a lightweight execution model from Meta and the successor to [Muse Ember](/meta/muse-ember). It is suited for high-volume coding and agent work, such as coding subtasks, document...",
+      "links": {
+        "platform_page": "https://openrouter.ai/meta/muse-ember-1.1:free",
+        "hugging_face": ""
+      },
+      "page_url": "https://openrouter.ai/meta/muse-ember-1.1:free"
+    }
+  ],
   "unchanged": [
     {
       "source": "openrouter",
@@ -130,29 +175,6 @@
         "hugging_face": "LiquidAI/LFM3-1.7B"
       },
       "page_url": "https://openrouter.ai/liquid/lfm-3-1.7b:free"
-    },
-    {
-      "source": "openrouter",
-      "id": "meta/muse-ember-1.1:free",
-      "name": "Meta: Muse Ember 1.1 (free)",
-      "context_length": 1048576,
-      "input_modalities": [
-        "text",
-        "image",
-        "video",
-        "file",
-        "audio"
-      ],
-      "output_modalities": [
-        "text"
-      ],
-      "created": 1796741635,
-      "description": "Muse Ember 1.1 is a lightweight execution model from Meta and the successor to [Muse Ember](/meta/muse-ember). It is suited for high-volume coding and agent work, such as coding subtasks, document...",
-      "links": {
-        "platform_page": "https://openrouter.ai/meta/muse-ember-1.1:free",
-        "hugging_face": ""
-      },
-      "page_url": "https://openrouter.ai/meta/muse-ember-1.1:free"
     },
     {
       "source": "openrouter",

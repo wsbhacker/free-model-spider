@@ -29,7 +29,7 @@
     {
       "source": "opencode",
       "id": "deepseek-v4.1-flash-free",
-      "name": "DeepSeek V4.1 Flash Free",
+      "name": "DeepSeek V4.1 Flash 1214 Free",
       "context_length": 200000,
       "input_modalities": [
         "text",
