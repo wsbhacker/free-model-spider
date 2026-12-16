@@ -1,8 +1,13 @@
 # OpenRouter 免费模型清单 2026-12-16
-> 免费 15 个（2026-12-15：+0 / -0）
+> 免费 16 个（2026-12-15：+1 / -0）
 
-## 🆕 新增——无变化
-- 无
+## 🆕 新增 (1)
+### scaledown/toolcall-fast:free
+- 名称：ScaleDown: Toolcall Fast (free)
+- 介绍：ScaleDown: Toolcall Fast (free) 是 ScaleDown 推出的免费约束解码模型（CDM）Toolcall-Fast，与 ScaleDown Toolcall 同源，但将输入上限设为 100k tokens 以降低响应延迟，并约束其只能调用指定工具。模型仅支持文本输入与文本输出，上下文长度 100k，最大输出约 90k tokens，通过 OpenRouter 等平台提供，提示与补全 tokens 均不收费。
+- 要点：ScaleDown 出品的免费约束解码模型（CDM）Toolcall-Fast；与 ScaleDown Toolcall 同一模型，输入上限 100k tokens 以降低延迟；被约束为只调用指定工具，适用于工具调用场景；文本进、文本出，上下文 100k、最大输出约 90k tokens；在 OpenRouter 等平台免费使用，不收取提示或补全费用
+- 注意：材料未说明该模型的具体参数规模、训练数据与底层架构；「最大输出 90k tokens」「上线日期」等信息来自 ModelsLab 页面，可能与 OpenRouter 实际限制略有差异。
+- 链接：[平台页](https://openrouter.ai/scaledown/toolcall-fast:free) ｜ <https://openrouter.ai/scaledown/toolcall:free> ｜ <https://modelslab.com/models/scaledown/scaledown-toolcall-fast-free> ｜ <https://scaledown.ai/>
 
 ## 🗑️ 移除——无变化
 - 无

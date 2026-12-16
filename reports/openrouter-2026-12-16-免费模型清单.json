@@ -4,8 +4,28 @@
   "display_name": "OpenRouter",
   "date": "2026-12-16",
   "baseline_date": "2026-12-15",
-  "total": 15,
-  "added": [],
+  "total": 16,
+  "added": [
+    {
+      "source": "openrouter",
+      "id": "scaledown/toolcall-fast:free",
+      "name": "ScaleDown: Toolcall Fast (free)",
+      "context_length": 100000,
+      "input_modalities": [
+        "text"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "created": 1797356898,
+      "description": "Toolcall-Fast is the same Constrained Decoding Model (CDM) as ScaleDown Toolcall, with input capped at 100k tokens so it responds with lower latency. It is constrained to the tools you...",
+      "links": {
+        "platform_page": "https://openrouter.ai/scaledown/toolcall-fast:free",
+        "hugging_face": ""
+      },
+      "page_url": "https://openrouter.ai/scaledown/toolcall-fast:free"
+    }
+  ],
   "removed": [],
   "unchanged": [
     {
