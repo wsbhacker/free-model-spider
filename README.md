@@ -74,29 +74,29 @@ Markdown 日报，由 GitHub Actions 每日北京时间 08:30 自动运行并提
 
 | 厂商 | 模型 | 发布日 | 距今（天） | 证据 |
 |---|---|---|---|---|
-| OpenAI | GPT-6.3 Astra | 2026-12-11 | 3 | [公告](https://openai.com/index/introducing-gpt-6-3-astra) |
-| OpenAI | GPT-6.2 Cyber | 2026-12-01 | 13 | [公告](https://openai.com/index/openai-aws-reinvent-2026) |
-| OpenAI | GPT-6.2 Sol | 2026-11-17 | 27 | [公告](https://openai.com/index/introducing-gpt-6-2-astra-sol) |
-| OpenAI | GPT-6.1 Terra | 2026-10-26 | 49 | [公告](https://openai.com/index/introducing-gpt-6-1-terra) |
-| OpenAI | GPT-6 Luna | 2026-09-22 | 83 | [公告](https://openai.com/index/introducing-gpt-6-sol-and-luna) |
-| Anthropic | Claude Fable 5.2 | 2026-11-09 | 35 | [公告](https://www.anthropic.com/news/claude-fable-and-mythos-5-2) |
-| Anthropic | Claude Mythos 5.2 | 2026-11-09 | 35 | [公告](https://www.anthropic.com/news/claude-fable-and-mythos-5-2) |
-| Anthropic | Claude Haiku 5.5 | 2026-10-07 | 68 | [公告](https://www.anthropic.com/claude-haiku-5-5) |
-| Anthropic | Claude Sonnet 5.5 | 2026-09-28 | 77 | [公告](https://www.anthropic.com/claude-sonnet-5-5) |
-| Anthropic | Claude Opus 5.5 | 2026-09-22 | 83 | [公告](https://www.anthropic.com/claude-opus-5-5) |
-| Google DeepMind | Gemini 4 Live | 2026-12-02 | 12 | [公告](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate) |
-| Google DeepMind | Gemini 4 Hydrogen | 2026-11-12 | 32 | [公告](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen) |
-| Google DeepMind | Gemini 4 Carbon | 2026-10-28 | 47 | [公告](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-carbon) |
-| DeepSeek | DeepSeek-V4.1-Flash-1017 | 2026-10-17 | 58 | [公告](https://api-docs.deepseek.com/zh-cn/news/news261017) |
-| DeepSeek | DeepSeek-V4-Pro-0813 | 2026-08-13 | 123 | [公告](https://api-docs.deepseek.com/zh-cn/news/news260813) |
-| 阿里 Qwen | Qwen4-35B-A3B | 2026-12-04 | 10 | [公告](https://qwen.ai/blog?id=qwen4-35b-a3b) |
-| 阿里 Qwen | Qwen3.8-Omni-Flash | 2026-09-18 | 87 | [公告](https://qwen.ai/blog?id=qwen3.8-omni-flash) |
-| 月之暗面 | Kimi K3.1 Pro | 2026-10-24 | 51 | [公告](https://www.kimi.com/news/kimi-k3-1-pro) |
-| 月之暗面 | Kimi K3.1 Pro Highspeed | 2026-10-24 | 51 | [公告](https://www.kimi.com/news/kimi-k3-1-pro) |
-| 智谱 AI | GLM-5.4 | 2026-11-23 | 21 | [公告](https://z.ai/blog/glm-5.4) |
-| 智谱 AI | GLM-5.3-Flash | 2026-08-26 | 110 | [公告](https://docs.bigmodel.cn/cn/update/new-releases) |
-| MiniMax | MiniMax M4 | 2026-12-03 | 11 | [公告](https://www.minimax.io/blog/m4) |
-| MiniMax | MiniMax M3 | 2026-06-01 | 196 | [公告](https://www.minimax.io/blog/minimax-m3) |
+| OpenAI | GPT-6.3 Astra | 2026-12-11 | 7 | [公告](https://openai.com/index/introducing-gpt-6-3-astra) |
+| OpenAI | GPT-6.2 Cyber | 2026-12-01 | 17 | [公告](https://openai.com/index/openai-aws-reinvent-2026) |
+| OpenAI | GPT-6.2 Sol | 2026-11-17 | 31 | [公告](https://openai.com/index/introducing-gpt-6-2-astra-sol) |
+| OpenAI | GPT-6.1 Terra | 2026-10-26 | 53 | [公告](https://openai.com/index/introducing-gpt-6-1-terra) |
+| OpenAI | GPT-6 Luna | 2026-09-22 | 87 | [公告](https://openai.com/index/introducing-gpt-6-sol-and-luna) |
+| Anthropic | Claude Fable 5.2 | 2026-11-09 | 39 | [公告](https://www.anthropic.com/news/claude-fable-and-mythos-5-2) |
+| Anthropic | Claude Mythos 5.2 | 2026-11-09 | 39 | [公告](https://www.anthropic.com/news/claude-fable-and-mythos-5-2) |
+| Anthropic | Claude Haiku 5.5 | 2026-10-07 | 72 | [公告](https://www.anthropic.com/claude-haiku-5-5) |
+| Anthropic | Claude Sonnet 5.5 | 2026-09-28 | 81 | [公告](https://www.anthropic.com/claude-sonnet-5-5) |
+| Anthropic | Claude Opus 5.5 | 2026-09-22 | 87 | [公告](https://www.anthropic.com/claude-opus-5-5) |
+| Google DeepMind | Gemini 4 Live | 2026-12-02 | 16 | [公告](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate) |
+| Google DeepMind | Gemini 4 Hydrogen | 2026-11-12 | 36 | [公告](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen) |
+| Google DeepMind | Gemini 4 Carbon | 2026-10-28 | 51 | [公告](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-carbon) |
+| DeepSeek | DeepSeek-V4.1-Flash-1214 | 2026-12-14 | 4 | [公告](https://api-docs.deepseek.com/zh-cn/updates) |
+| DeepSeek | DeepSeek-V4-Pro-0813 | 2026-08-13 | 127 | [公告](https://api-docs.deepseek.com/zh-cn/news/news260813) |
+| 阿里 Qwen | Qwen4-35B-A3B | 2026-12-04 | 14 | [公告](https://qwen.ai/blog?id=qwen4-35b-a3b) |
+| 阿里 Qwen | Qwen3.8-Omni-Flash | 2026-09-18 | 91 | [公告](https://qwen.ai/blog?id=qwen3.8-omni-flash) |
+| 月之暗面 | Kimi K3.1 Pro | 2026-10-24 | 55 | [公告](https://www.kimi.com/news/kimi-k3-1-pro) |
+| 月之暗面 | Kimi K3.1 Pro Highspeed | 2026-10-24 | 55 | [公告](https://www.kimi.com/news/kimi-k3-1-pro) |
+| 智谱 AI | GLM-5.4 | 2026-11-23 | 25 | [公告](https://z.ai/blog/glm-5.4) |
+| 智谱 AI | GLM-5.3-Flash | 2026-08-26 | 114 | [公告](https://docs.bigmodel.cn/cn/update/new-releases) |
+| MiniMax | MiniMax M4 | 2026-12-03 | 15 | [公告](https://www.minimax.io/blog/m4) |
+| MiniMax | MiniMax M3 | 2026-06-01 | 200 | [公告](https://www.minimax.io/blog/minimax-m3) |
 
-> 更新于 2026-12-14
+> 更新于 2026-12-18
 <!-- fms-vendors:end -->
