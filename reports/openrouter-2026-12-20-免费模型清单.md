@@ -4,10 +4,10 @@
 ## 🆕 新增 (1)
 ### prime-intellect/intellect-4:free
 - 名称：Prime Intellect: INTELLECT-4 (free)
-- 介绍：INTELLECT-4 是 Prime Intellect 推出的 284B 参数（激活 13B）MoE 模型，由 DeepSeek-V4-Flash-Base 后训练而来，面向长时间运行的智能体任务。它以递归语言模型（RLM）方式原生训练，擅长长程编码与知识工作、多智能体编排。模型采用开放权重、MIT 许可，可免费在 Prime Agent 及本平台使用（token 计价为零），免费层收集的轨迹将用于 Data Factory 及后续 INTELLECT-4.1 训练。
-- 要点：284B 总参数 / 13B 激活的 MoE 架构；基于 DeepSeek-V4-Flash-Base 后训练，原生 RLM 递归语言模型；面向长程编码、知识工作与多智能体编排；开放权重、MIT 许可，提供免费与付费层；上下文长度 1,048,576 tokens，文本输入输出
-- 注意：描述中“trained as a recursive language model: it acts by writing...”被截断，RLM 具体机制细节不完整；免费层与 Data Factory 的具体数据用途仅依据 X 平台推文整理。
-- 链接：[平台页](https://openrouter.ai/prime-intellect/intellect-4:free) ｜ <https://x.com/PrimeIntellect/status/2134141374987747573> ｜ <https://x.com/PrimeIntellect/status/2134141352564969675> ｜ <https://www.primeintellect.ai/blog/intellect-4>
+- 介绍：INTELLECT-4 是 Prime Intellect 推出的 284B 参数（激活 13B）MoE 模型，基于 DeepSeek-V4-Flash-Base 后训练，原生以递归语言模型（RLM）方式训练，面向长时程智能体任务、长程编码与知识工作，支持多智能体编排。上下文窗口达 1048576，仅支持文本输入输出，权重以 MIT 协议开源，并配套 prime-rl、verifiers、Prime Agent 等开源栈。该版本在 OpenRouter 及 Prime Agent 中免费使用。
+- 要点：284B 总参数 / 13B 激活的 MoE 架构，上下文长度 1048576；原生递归语言模型（RLM），面向长时程智能体与多智能体编排；开源权重（MIT 协议），配套 prime-rl、verifiers、Prime Agent；免费档会采集 trace，用于 Data Factory 以生成任务、校准难度并反哺 INTELLECT-4.1 训练
+- 注意：元数据中 description 被截断，RLM 的具体机制细节不完整；训练数据、基准成绩等材料未提供。
+- 链接：[平台页](https://openrouter.ai/prime-intellect/intellect-4:free) ｜ <https://x.com/PrimeIntellect/status/2134141374987747573> ｜ <https://www.primeintellect.ai/blog/intellect-4> ｜ <https://www.primeintellect.ai/papers/intellect-4.pdf>
 
 ## 🗑️ 移除——无变化
 - 无
