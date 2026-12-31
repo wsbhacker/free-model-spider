@@ -751,9 +751,9 @@
             {
               "arena": "agents",
               "category": "pdf",
-              "elo": 1101,
-              "win_rate": 37.4,
-              "rank": 49
+              "elo": 1096,
+              "win_rate": 37,
+              "rank": 50
             },
             {
               "arena": "agents",
@@ -802,7 +802,7 @@
               "category": "svg",
               "elo": 1113,
               "win_rate": 31.9,
-              "rank": 85
+              "rank": 84
             },
             {
               "arena": "models",
@@ -1022,16 +1022,16 @@
             {
               "arena": "agents",
               "category": "codetovideo",
-              "elo": 824,
+              "elo": 822,
               "win_rate": 18.5,
               "rank": 39
             },
             {
               "arena": "agents",
               "category": "fullstack",
-              "elo": 1099,
-              "win_rate": 22,
-              "rank": 57
+              "elo": 1098,
+              "win_rate": 21.7,
+              "rank": 59
             },
             {
               "arena": "agents",
@@ -1043,8 +1043,8 @@
             {
               "arena": "agents",
               "category": "pdf",
-              "elo": 1073,
-              "win_rate": 35.2,
+              "elo": 1072,
+              "win_rate": 35.1,
               "rank": 53
             },
             {
@@ -1057,8 +1057,8 @@
             {
               "arena": "models",
               "category": "3d",
-              "elo": 1041,
-              "win_rate": 24.8,
+              "elo": 1042,
+              "win_rate": 24.9,
               "rank": 115
             },
             {
@@ -1085,8 +1085,8 @@
             {
               "arena": "models",
               "category": "svg",
-              "elo": 1114,
-              "win_rate": 25.3,
+              "elo": 1113,
+              "win_rate": 25.2,
               "rank": 83
             },
             {
@@ -1099,9 +1099,9 @@
             {
               "arena": "models",
               "category": "website",
-              "elo": 1205,
-              "win_rate": 34,
-              "rank": 108
+              "elo": 1204,
+              "win_rate": 33.9,
+              "rank": 109
             }
           ],
           "artificial_analysis": {
@@ -1542,8 +1542,8 @@
             {
               "arena": "agents",
               "category": "fullstack",
-              "elo": 1405,
-              "win_rate": 58.6,
+              "elo": 1403,
+              "win_rate": 58.2,
               "rank": 5
             },
             {
@@ -1556,8 +1556,8 @@
             {
               "arena": "agents",
               "category": "pdf",
-              "elo": 1205,
-              "win_rate": 54,
+              "elo": 1203,
+              "win_rate": 53.6,
               "rank": 23
             },
             {
@@ -1599,7 +1599,7 @@
               "arena": "models",
               "category": "svg",
               "elo": 1292,
-              "win_rate": 50.7,
+              "win_rate": 50.8,
               "rank": 24
             },
             {
@@ -1626,9 +1626,9 @@
             {
               "arena": "agents",
               "category": "python-pptxslides",
-              "elo": 1189,
+              "elo": 1187,
               "win_rate": 42.7,
-              "rank": 16
+              "rank": 17
             },
             {
               "arena": "agents",
